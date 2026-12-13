@@ -17,13 +17,14 @@
   .links a { color:var(--accent); text-decoration:none; margin-right:14px; font-size:.94rem; }
   .links a:hover { text-decoration:underline; }
   h2 { font-size:1.12rem; margin:38px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  h3 { font-size:.95rem; margin:20px 0 8px; color:#2b333c; }
   p { margin:0 0 12px; }
   ul { margin:0 0 12px; padding-left:20px; }
   li { margin-bottom:6px; }
   dl.skills dt { font-weight:600; float:left; margin-right:6px; }
   dl.skills dd { margin:0 0 8px; color:#2b333c; }
   ol.pubs { padding-left:22px; margin:0; }
-  ol.pubs li { margin-bottom:11px; font-size:.95rem; }
+  ol.pubs li, ul.pubs li { margin-bottom:11px; font-size:.95rem; }
   .tag { display:inline-block; font-size:.76rem; color:#0f4c9a; background:#e8f0fb;
          border:1px solid #cfdff5; border-radius:4px; padding:0 6px; margin-left:6px; vertical-align:1px; }
   .meta { color:var(--muted); font-size:.86rem; }
@@ -42,64 +43,80 @@
     <p class="role">Computational assessment of age-friendly built environments</p>
     <p class="links">
       <a href="mailto:wenquan@student.usm.my">wenquan@student.usm.my</a>
-      <a href="https://scholar.google.com/citations?user=BMsvy5kAAAAJ">Google Scholar</a>
       <a href="https://github.com/WENQUAN0816">GitHub</a>
       <a href="https://wenquan0816.github.io/age-friendly-community-map/">Live demo</a>
+      <a href="resume.pdf">CV (PDF)</a>
     </p>
   </div>
 </header>
 
 <h2>About</h2>
 <p>I work on machine learning and natural-language methods for measuring the built environment. My published work uses NLP and SciBERT topic modelling, LLM-assisted indicator construction, meta-learning and attentive neural processes, LSTM model predictive control, generative models, 3D point-cloud segmentation with transfer learning, and multi-criteria decision analysis (fuzzy Delphi, AHP, DEMATEL).</p>
-<p>PhD in Interior Design, Universiti Sains Malaysia, awarded 2026 — the programme sits in an architecture school, but the research itself is computational. Eleven first-author SCIE/SSCI articles accepted, ten of them JCR Q1, cumulative impact factor 57.0 (2025 JCR); three further articles are co-authored. Principal Investigator of five funded projects.</p>
+<p>PhD in Interior Design, Universiti Sains Malaysia (October 2021&ndash;December 2026), specialisation Building and Spatial Evaluation &mdash; the programme sits in an architecture school, but the research itself is computational. Fifteen journal articles accepted or published: eleven as first author, ten of those in JCR Q1, cumulative first-author impact factor 59.4 (2025 JCR, released June 2026); four further articles are co-authored and three manuscripts are under review. Principal Investigator of five funded projects.</p>
 
 <h2>Research interests</h2>
 <ul>
   <li><strong>NLP of built-environment evidence.</strong> SciBERT topic modelling, LLM-assisted indicator construction, retrieval over policy, survey and assessment text.</li>
-  <li><strong>Machine learning for spatial assessment.</strong> Deep learning on 3D point clouds, transfer and meta-learning under small samples, interpretability with SHAP.</li>
+  <li><strong>Spatial-intelligence assessment frameworks.</strong> Deep learning on 3D point clouds, transfer and meta-learning under small samples, SHAP interpretability, and the coupling of spatial world models with 3D Gaussian splatting (3DGS) reconstruction so that a built environment can be reconstructed, queried and scored inside one pipeline.</li>
   <li><strong>Decision-analytic weighting.</strong> Fuzzy Delphi, AHP and DEMATEL for indicator systems under expert uncertainty, with consistency control.</li>
-  <li><strong>Software realisation.</strong> Rule engines, versioned scoring specifications, regression tests, offline-first mobile data capture, and public web demos.</li>
+  <li><strong>Age-friendly and resilient environments</strong>, healthy-ageing cohorts, building performance, thermal comfort and energy flexibility.</li>
 </ul>
 
 <h2>Computational skills</h2>
 <dl class="skills">
   <dt>Programming</dt><dd>Python (primary), LaTeX</dd>
   <dt>Machine learning</dt><dd>PyTorch, scikit-learn, Hugging Face Transformers (SciBERT and related encoders), SHAP</dd>
-  <dt>Spatial data</dt><dd>3D point-cloud processing, semantic segmentation, geometric feature engineering</dd>
   <dt>Statistical models</dt><dd>random forests, GANs, LSTM, meta-learning, multi-criteria decision models</dd>
-  <dt>Engineering practice</dt><dd>rule-engine design, test oracles and regression testing, offline-first data capture, Git, GitHub Pages</dd>
+  <dt>Research engineering</dt><dd>rule-engine design, test oracles and regression testing, offline-first data capture, Git, GitHub Pages</dd>
+  <dt>Languages</dt><dd>Mandarin Chinese (native), English (advanced academic and professional proficiency, TOEFL 86/120), Malay (conversational)</dd>
 </dl>
 
-<h2>Publications — accepted, first author</h2>
-<p class="meta">Ordered by outlet strength: high-impact venues first, then the age-friendly assessment papers. Quartiles follow the 2025 Journal Citation Reports; full author lists allow first authorship to be verified.</p>
+<h2>Education</h2>
+<ul>
+  <li><strong>PhD, Universiti Sains Malaysia</strong> &mdash; October 2021&ndash;December 2026. School of Housing, Building and Planning; Field: Interior Design; Specialisation: Building and Spatial Evaluation. Dissertation: <em>A computational assessment framework for age-friendly residential environments</em>. Supervisor: Dr Mazran Ismail.</li>
+  <li><strong>Master of Engineering in Architecture, Henan University of Technology, China</strong> &mdash; 2014&ndash;2017. Architectural design and theory.</li>
+  <li><strong>Bachelor of Engineering in Architecture, Anyang Normal University, China</strong> &mdash; 2009&ndash;2014. Five-year architecture programme with Education as the minor component.</li>
+</ul>
+
+<h2>Publications</h2>
+<h3>A. First author &mdash; accepted or published (11)</h3>
+<p class="meta">Quartiles and impact factors follow the 2025 Journal Citation Reports (released June 2026). Full author lists allow first authorship to be verified.</p>
 <ol class="pubs">
-  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). Point-cloud component segmentation for age-friendly home assessment using adapted attention transfer learning. <em>Journal of Big Data</em>. <span class="tag">SCIE Q1 · IF 10.8</span> <span class="meta">accepted 2026; DOI pending</span></li>
-  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). Spatiotemporal deep learning for multimodal thermal comfort assessment and prediction in community elderly day-care centers. <em>Energy and Buildings</em>, 372, 118266. <span class="tag">SCIE Q1 · IF 8.0</span> <a class="doi" href="https://doi.org/10.1016/j.enbuild.2026.118266">doi</a></li>
-  <li>Liu, R.; Wen, Q.; Ismail, M. (2026). Dual-mode radiative cooling and solar heating roof-panel system for year-round energy management of grain warehouses. <em>Solar Energy</em>. <span class="tag">SCIE Q1 · IF 7.9 · second author</span> <span class="meta">accepted 2026; DOI pending</span></li>
-  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H. (2026). An evidence-based fire resilience assessment framework for elderly residents in Hong Kong's high-rise communities. <em>Humanities and Social Sciences Communications</em>. <span class="tag">SSCI Q1 · IF 3.6</span> <span class="meta">accepted 2026; DOI pending</span></li>
-  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H. (2026). A multi-dimensional resilience assessment framework for indoor aging-friendly environments: LLM-assisted indicator construction using Google Gemini Pro. <em>Humanities and Social Sciences Communications</em>. <span class="tag">SSCI Q1 · IF 3.6</span> <a class="doi" href="https://doi.org/10.1057/s41599-026-09176-7">doi</a></li>
-  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). An older HIV-infected individual-centric framework for age-friendly living environment assessment in China. <em>BMC Geriatrics</em>. <span class="tag">SCIE&amp;SSCI Q1 · IF 4.5</span> <a class="doi" href="https://doi.org/10.1186/s12877-026-08090-6">doi</a></li>
-  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H. (2026). Transforming vacant rural school buildings into age-friendly facilities under China's aging and low-fertility context. <em>BMC Geriatrics</em>. <span class="tag">SCIE&amp;SSCI Q1 · IF 4.5</span> <a class="doi" href="https://doi.org/10.1186/s12877-025-06772-1">doi</a></li>
-  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y.; Hu, C. (2026). AFLE-HIV: developing an age-friendly living environment assessment framework for elderly HIV-infected individuals in China. <em>BMC Public Health</em>. <span class="tag">SCIE Q1 · IF 4.4</span> <a class="doi" href="https://doi.org/10.1186/s12889-026-27748-9">doi</a></li>
-  <li>Wen, Q.; Zhang, J.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). Causal model of age-friendly living environment factors for older adults living with HIV in China: text mining, fuzzy DEMATEL and regional comparison. <em>Frontiers in Public Health</em>. <span class="tag">SCIE&amp;SSCI Q1 · IF 4.1</span> <a class="doi" href="https://doi.org/10.3389/fpubh.2026.1873646">doi</a></li>
-  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). Community assessment for healthy aging in China: an NLP-based multi-criteria framework. <em>Journal of Health, Population and Nutrition</em>. <span class="tag">SCIE Q2 · IF 3.7</span> <span class="meta">accepted 15 November 2026; DOI pending</span></li>
-  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H. (2026). A LSTM-based model predictive control method for unlocking the potential of building energy flexibility in Malaysian commercial buildings. <em>Scientific Reports</em>. <span class="tag">SCIE Q1 · IF 4.9</span> <a class="doi" href="https://doi.org/10.1038/s41598-026-53501-8">doi</a></li>
-  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). Real-world energy efficiency assessment of refrigeration systems in grain storage warehouses. <em>Scientific Reports</em>. <span class="tag">SCIE Q1 · IF 4.9</span> <span class="meta">accepted, in press</span> <a class="doi" href="https://doi.org/10.1038/s41598-026-72539-2">doi</a></li>
+  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). Point-cloud component segmentation for age-friendly home assessment using adapted attention transfer learning. <em>Journal of Big Data</em>. <span class="tag">SCIE Q1 &middot; IF 10.8</span> <a class="doi" href="https://doi.org/10.1186/s40537-026-01597-0">doi</a></li>
+  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). Spatiotemporal deep learning for multimodal thermal comfort assessment and prediction in community elderly day-care centers. <em>Energy and Buildings</em>, 372, 118266. <span class="tag">SCIE Q1 &middot; IF 8.0</span> <a class="doi" href="https://doi.org/10.1016/j.enbuild.2026.118266">doi</a></li>
+  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). An older HIV-infected individual-centric framework for age-friendly living environment assessment in China: integrating topic modeling, Delphi consensus, and hierarchical needs analysis. <em>BMC Geriatrics</em>. <span class="tag">SCIE&amp;SSCI Q1 &middot; IF 4.5</span> <a class="doi" href="https://doi.org/10.1186/s12877-026-08090-6">doi</a></li>
+  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H. (2026). Transforming vacant rural school buildings into age-friendly facilities under China's aging and low-fertility context: a natural language processing-based evaluation framework. <em>BMC Geriatrics</em>. <span class="tag">SCIE&amp;SSCI Q1 &middot; IF 4.5</span> <a class="doi" href="https://doi.org/10.1186/s12877-025-06772-1">doi</a></li>
+  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y.; Hu, C. (2026). AFLE-HIV: developing an age-friendly living environment assessment framework for elderly HIV-infected individuals in China. <em>BMC Public Health</em>. <span class="tag">SCIE Q1 &middot; IF 4.4</span> <a class="doi" href="https://doi.org/10.1186/s12889-026-27748-9">doi</a></li>
+  <li>Wen, Q.; Zhang, J.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). Causal model of age-friendly living environment factors for older adults living with HIV in China: text mining, fuzzy DEMATEL and regional comparison. <em>Frontiers in Public Health</em>. <span class="tag">SCIE&amp;SSCI Q1 &middot; IF 4.1</span> <a class="doi" href="https://doi.org/10.3389/fpubh.2026.1873646">doi</a></li>
+  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H. (2026). Governing fire resilience for older residents in Hong Kong high-rise communities: an evidence-based assessment framework. <em>Humanities and Social Sciences Communications</em>. <span class="tag">SSCI Q1 &middot; IF 4.8</span> <a class="doi" href="https://doi.org/10.1057/s41599-026-09877-z">doi</a></li>
+  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H. (2026). A multi-dimensional resilience assessment framework for indoor aging-friendly environments: LLM-assisted indicator construction using Google Gemini Pro. <em>Humanities and Social Sciences Communications</em>. <span class="tag">SSCI Q1 &middot; IF 4.8</span> <a class="doi" href="https://doi.org/10.1057/s41599-026-09176-7">doi</a></li>
+  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H. (2026). A LSTM-based model predictive control method for unlocking the potential of building energy flexibility in Malaysian commercial buildings. <em>Scientific Reports</em>. <span class="tag">SCIE Q1 &middot; IF 4.9</span> <a class="doi" href="https://doi.org/10.1038/s41598-026-53501-8">doi</a></li>
+  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). Real-world energy efficiency assessment of refrigeration systems in grain storage warehouses: evidence from 65 facilities in Henan Province, China. <em>Scientific Reports</em>. <span class="tag">SCIE Q1 &middot; IF 4.9</span> <a class="doi" href="https://doi.org/10.1038/s41598-026-72539-2">doi</a></li>
+  <li>Wen, Q.; Ismail, M.; Abdul Nasir, M. H.; Wu, Y. (2026). Community assessment for healthy aging in China: an NLP-based multi-criteria framework. <em>Journal of Health, Population and Nutrition</em>. <span class="tag">SCIE Q2 &middot; IF 3.7</span> <a class="doi" href="https://doi.org/10.1186/s41043-026-01521-5">doi</a></li>
 </ol>
 
-<h2>Co-authored</h2>
-<ul>
-  <li>Xu, W.; Ismail, M.; Shahruddin, S.; Wen, Q.; Li, Y. (2025). Exploring tourists' intentions to adopt augmented reality in cultural heritage museums. <em>SAGE Open</em>. <span class="tag">SSCI Q1 · IF 2.4</span></li>
-  <li>Liu, Z.; Ge, W.; Yang, Z.; Liu, Q.; Wen, Q. (2026). Visual mapping of multimodal emotion features for intelligent interaction design. <em>JoVE, Engineering</em>. <span class="tag">SCIE Q3 · IF 1.2</span></li>
-  <li>Zhu, X.; Saelee, S.; Wen, Q. (2026). Older visitors' acceptance of augmented-reality heritage interpretation. <em>Frontiers in Education</em>. <span class="tag">ESCI Q1 · IF 2.6</span></li>
+<h3>B. Co-authored &mdash; accepted or published (4)</h3>
+<ul class="pubs">
+  <li>Liu, R.; <strong>Wen, Q.</strong>; Ismail, M. (2026). Dual-mode radiative cooling and solar heating roof-panel system for year-round energy management of grain warehouses. <em>Solar Energy</em>. <span class="tag">SCIE Q1 &middot; IF 7.9 &middot; second and corresponding author</span></li>
+  <li>Xu, W.; Ismail, M.; Shahruddin, S.; <strong>Wen, Q.</strong>; Li, Y. (2025). Exploring tourists' intentions to adopt augmented reality in cultural heritage museums. <em>SAGE Open</em>. <span class="tag">SSCI Q1 &middot; IF 2.4</span> <a class="doi" href="https://doi.org/10.1177/21582440251339936">doi</a></li>
+  <li>Zhu, X.; Saelee, S.; <strong>Wen, Q.</strong> (2026). Older visitors' acceptance of augmented-reality heritage interpretation: an extended technology acceptance model for informal cultural heritage learning. <em>Frontiers in Education, Digital Education</em>. <span class="tag">ESCI Q1 &middot; IF 2.6</span> <a class="doi" href="https://doi.org/10.3389/feduc.2026.1889292">doi</a></li>
+  <li>Liu, Z.; Ge, W.; Yang, Z.; Liu, Q.; <strong>Wen, Q.</strong> (2026). Visual mapping of multimodal emotion features for intelligent interaction design. <em>JoVE, Engineering</em>. <span class="tag">SCIE Q3 &middot; IF 1.2</span></li>
+</ul>
+
+<h3>C. Under review &mdash; first and corresponding author</h3>
+<ul class="pubs">
+  <li>Meta-learning framework for healthy aging assessment: attentive neural processes with cross-region generalization within CHARLS. <em>Neural Networks</em> (Elsevier), NEUNET-D-26-01296R1, revised submission under review.</li>
+  <li>Spatial fall risk prediction in elderly residential environments using 3D point cloud-derived features and ensemble learning with SHAP interpretability. <em>Egyptian Informatics Journal</em>, EGIJ-D-26-00407R1, minor revision invited, resubmission due 23 December 2026.</li>
+  <li>Digital-social connectedness and healthy ageing transitions in a multiple cohort study. <em>npj Digital Medicine</em>, with the editors.</li>
 </ul>
 
 <h2>Selected projects</h2>
 <ul>
-  <li><strong>Age-friendly living environment assessment service</strong> — turns a weighted indicator index into a caregiver-operable tool with versioned scoring rules, offline capture and audit logs. <a class="doi" href="https://wenquan0816.github.io/age-friendly-community-map/">Public demo</a></li>
-  <li><strong>Community resilience assessment (Henan, China)</strong> — SciBERT extraction, GAN and random-forest prediction, Planning Malaysia 2025.</li>
-  <li><strong>Point-cloud home assessment</strong> — component segmentation and transfer learning for home-level compliance checking, Journal of Big Data 2026.</li>
-  <li><strong>Thermal comfort and energy flexibility</strong> — spatiotemporal deep learning in elderly day-care centres; LSTM model predictive control in commercial buildings.</li>
+  <li><strong>Age-friendly living environment assessment service</strong> &mdash; turns a weighted indicator index into a caregiver-operable tool with versioned scoring rules, offline capture and audit logs. <a class="doi" href="https://wenquan0816.github.io/age-friendly-community-map/">Public demo</a></li>
+  <li><strong>Spatial world models for indoor assessment</strong> &mdash; a fifty-indicator framework with an observability axis, coupling world-model reasoning with 3D Gaussian splatting reconstruction (under review, <em>Journal of Building Engineering</em>).</li>
+  <li><strong>Community resilience assessment (Henan, China)</strong> &mdash; SciBERT extraction, GAN and random-forest prediction, Planning Malaysia 2025.</li>
+  <li><strong>Point-cloud home assessment</strong> &mdash; component segmentation and transfer learning for home-level compliance checking, Journal of Big Data 2026.</li>
+  <li><strong>Thermal comfort and energy flexibility</strong> &mdash; spatiotemporal deep learning in elderly day-care centres; LSTM model predictive control in commercial buildings.</li>
 </ul>
 
 <h2>Funding as Principal Investigator</h2>
@@ -111,17 +128,17 @@
   <li>Universal design for new communities, Henan Provincial Social Science Research Fund, SKL-2018-490 (2018, First Prize).</li>
 </ul>
 
-<h2>Languages</h2>
-<p>Malay (conversational); English (advanced academic and professional proficiency, TOEFL 86/120); Mandarin Chinese (native).</p>
+<h2>Teaching and appointments</h2>
+<ul>
+  <li><strong>Lecturer</strong>, School of Art and Design, Zhengzhou University of Light Industry, China &mdash; 2017&ndash;2021. Design studio, architectural history and theory, computer-aided design.</li>
+  <li><strong>Part-time Lecturer</strong>, Henan University of Animal Husbandry and Economy, China &mdash; 2019&ndash;2021.</li>
+</ul>
 
-<h2>Peer review</h2>
-<p>Reviewer for <em>International Journal of Human&ndash;Computer Interaction</em>, <em>BMC Health Services Research</em> and <em>SAGE Open</em>.</p>
-
-<h2>Teaching</h2>
-<p>Lecturer, Easton International Art College, Zhengzhou University of Light Industry, 2017–2021 — design studio, architectural history and theory, computer-aided design.</p>
+<h2>Peer review and service</h2>
+<p>Reviewer for <em>International Journal of Human&ndash;Computer Interaction</em>, <em>BMC Health Services Research</em> and <em>SAGE Open</em>. Secretary, HBP Postgraduate Student Association, Universiti Sains Malaysia (2025&ndash;2026). Member, Architectural Society of China. Higher Education Teaching Qualification Certificate and Lecturer professional-title credential (China).</p>
 
 <footer>
-  Quan Wen · wenquan@student.usm.my · Google Scholar and GitHub are the maintained academic profiles.
+  Quan Wen &middot; wenquan@student.usm.my &middot; ORCID 0009-0005-3975-8104 &middot; GitHub is the maintained academic profile.
 </footer>
 
 </div>
